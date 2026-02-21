@@ -9,7 +9,7 @@ def display_banner():
     print(r"""
 
                                                        
-                              From RavanPlayzz And SenseiRishav
+                              From RavanPlayzz And SenseiRishavv
     """)
 
 def generate_random_string(length=100):
